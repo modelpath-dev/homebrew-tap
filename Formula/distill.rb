@@ -1,8 +1,8 @@
 class Distill < Formula
   desc "Train a small local model to copy the work a big one does for you"
   homepage "https://github.com/modelpath-dev/Distill"
-  url "https://github.com/modelpath-dev/Distill/archive/refs/tags/v0.1.2.tar.gz"
-  sha256 "b4d76f4af2e0aeb911aa059e6d7bfb69db6af46b81c091a60548de780cefbe6f"
+  url "https://github.com/modelpath-dev/Distill/archive/refs/tags/v0.1.3.tar.gz"
+  sha256 "da6d98ff5b5087d97a4eb97e27462c3c73d005705614d7312e89faa9e2fab0a6"
   license "Apache-2.0"
 
   depends_on "uv" => :build
